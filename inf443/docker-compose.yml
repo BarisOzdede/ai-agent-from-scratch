@@ -1,0 +1,27 @@
+# Local isolated environment for agent code execution (replaces E2B).
+# Start:  docker compose -f inf443/docker-compose.yml up -d --build
+# Stop:   docker compose -f inf443/docker-compose.yml down
+
+services:
+  sandbox:
+    build: ./sandbox
+    container_name: inf443-sandbox
+    ports:
+      - "127.0.0.1:8000:8000"        # reachable only from this computer
+    environment:
+      EXEC_TIMEOUT: "60"             # seconds per code execution
+    volumes:
+      - ./tools_store:/tools:ro      # dynamically created tools (read-only inside)
+      - ./outputs:/workspace/outputs # charts come back to the host here
+    # --- isolation & resource limits ---
+    read_only: true                  # container filesystem cannot be modified...
+    tmpfs:
+      - /tmp                         # ...except these in-memory scratch areas
+      - /workspace                   # (wiped when the container restarts)
+    cap_drop: [ALL]                  # no Linux capabilities
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1g
+    cpus: 1.0
+    pids_limit: 128                  # stops fork bombs
+    restart: unless-stopped
