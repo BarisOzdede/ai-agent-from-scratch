@@ -10,12 +10,15 @@ scratch_agents, we extend it:
 
 from __future__ import annotations
 
+import time
+
 from scratch_agents.agent import Agent
 from scratch_agents.context import AgentResult, ExecutionContext
 from scratch_agents.tools.base import tool
 
 from inf443.sandbox_backends import create_sandbox
 from inf443.tool_registry import record_usage
+from inf443.tracking import current_stats
 
 
 def format_execution(output: dict) -> str:
@@ -56,7 +59,13 @@ def execute_python(context: ExecutionContext, code: str) -> str:
     used = record_usage(code)  # counts reuse of saved tools
     if used:
         context.state.setdefault("tools_reused", []).extend(used)
-    return format_execution(context.code_env.run_code(code))
+    start = time.perf_counter()
+    output = context.code_env.run_code(code)
+    stats = current_stats()  # measured for task 6 (E2B vs Docker speed)
+    stats.sandbox_exec_seconds += time.perf_counter() - start
+    stats.sandbox_executions += 1
+    stats.sandbox_errors += output["error"] is not None
+    return format_execution(output)
 
 
 class SandboxAgent(Agent):
@@ -78,5 +87,6 @@ class SandboxAgent(Agent):
             context.state.setdefault("sandbox_startup_seconds", []).append(
                 context.code_env.startup_seconds
             )
+            current_stats().sandbox_startups.append(context.code_env.startup_seconds)
         # Agent.run() closes the sandbox in its `finally` block
         return await super().run(user_input, context=context, **kwargs)

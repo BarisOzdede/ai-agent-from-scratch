@@ -15,9 +15,9 @@ services:
       - ./outputs:/workspace/outputs # charts come back to the host here
     # --- isolation & resource limits ---
     read_only: true                  # container filesystem cannot be modified...
-    tmpfs:
-      - /tmp                         # ...except these in-memory scratch areas
-      - /workspace                   # (wiped when the container restarts)
+    tmpfs:                           # ...except these in-memory scratch areas
+      - /tmp:mode=1777               # (wiped when the container restarts;
+      - /workspace:mode=1777         #  mode=1777 lets the unprivileged user write)
     cap_drop: [ALL]                  # no Linux capabilities
     security_opt:
       - no-new-privileges:true
