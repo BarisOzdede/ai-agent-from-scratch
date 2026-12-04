@@ -15,6 +15,7 @@ from scratch_agents.context import AgentResult, ExecutionContext
 from scratch_agents.tools.base import tool
 
 from inf443.sandbox_backends import create_sandbox
+from inf443.tool_registry import record_usage
 
 
 def format_execution(output: dict) -> str:
@@ -52,6 +53,9 @@ def execute_python(context: ExecutionContext, code: str) -> str:
     """
     if context.code_env is None:
         return "Error: no sandbox is attached to this agent."
+    used = record_usage(code)  # counts reuse of saved tools
+    if used:
+        context.state.setdefault("tools_reused", []).extend(used)
     return format_execution(context.code_env.run_code(code))
 
 
