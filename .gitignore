@@ -20,3 +20,8 @@ book/
 spec/
 adk-python/
 REVIEW_NOTES.md
+
+# Local data and notebook artifacts
+gaia_cache/
+gaia_workspace/
+.ipynb_checkpoints/
