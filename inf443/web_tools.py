@@ -18,6 +18,14 @@ from scratch_agents.tools.base import tool
 
 MAX_PAGE_CHARS = 8_000
 
+# Pages already downloaded during the current question (cleared before each question,
+# so every experiment run starts from the same state).
+_PAGE_CACHE: dict[str, str] = {}
+
+
+def clear_page_cache() -> None:
+    _PAGE_CACHE.clear()
+
 
 def _client() -> TavilyClient:
     return TavilyClient(api_key=os.environ["TAVILY_API_KEY"])
@@ -73,14 +81,16 @@ def read_page(url: str, focus: str = "") -> str:
         url: Page URL
         focus: Keywords describing the data you need (used to filter long pages)
     """
-    try:
-        response = _client().extract(urls=[url], format="markdown")
-    except Exception as e:
-        return f"EMPTY PAGE (error: {e})"
-    results = response.get("results", [])
-    if not results or not results[0].get("raw_content"):
-        return "EMPTY PAGE (no content could be extracted)"
-    content = results[0]["raw_content"]
+    if url not in _PAGE_CACHE:
+        try:
+            response = _client().extract(urls=[url], format="markdown")
+        except Exception as e:
+            return f"EMPTY PAGE (error: {e})"
+        results = response.get("results", [])
+        if not results or not results[0].get("raw_content"):
+            return "EMPTY PAGE (no content could be extracted)"
+        _PAGE_CACHE[url] = results[0]["raw_content"]
+    content = _PAGE_CACHE[url]
     title_match = re.search(r"^#\s+(.+)$", content, re.MULTILINE)
     title = title_match.group(1).strip() if title_match else url
     return f"PAGE TITLE: {title}\nURL: {url}\n\n{_filter_page(content, focus)}"

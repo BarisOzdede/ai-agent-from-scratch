@@ -74,8 +74,9 @@ Rules:
   be found, report it as NOT FOUND.
 - Nobody can answer questions: never ask the user anything or offer options. Always deliver
   the best complete answer you can.
-- Finish with the final answer: the key numbers, a short explanation, the data sources
-  (page titles or URLs) and the chart file paths that code_manager reported."""
+- Finish with the final answer: the full data used (compact table, every item/year), the
+  computed key numbers, a short explanation, the data sources (page titles or URLs) and the
+  chart file paths that code_manager reported."""
 
 WEB_MANAGER_PROMPT = """You are the web manager. Find the requested data with web_search and read_page.
 - Budget: at most 4 web_search calls and 4 read_page calls. Stop as soon as you have the data.
@@ -87,13 +88,16 @@ WEB_MANAGER_PROMPT = """You are the web manager. Find the requested data with we
 - A partial answer is better than none: report what you found and mark the rest NOT FOUND."""
 
 CODE_MANAGER_PROMPT = """You are the code manager. You run Python with execute_python in an isolated sandbox.
-- First call list_saved_tools; reuse a saved function instead of rewriting it.
+- The request starts with the list of SAVED TOOLS. Reuse a saved function instead of
+  rewriting it (it is already loaded; just call it).
 - Use only the data given in the request. Never invent numbers.
 - Print every number you report. Create charts with matplotlib (titles, axis labels, legends).
   Charts are saved automatically when your code finishes: do not call plt.show(), plt.savefig()
   or write any files yourself.
-- If you write a general, reusable function (parameterized, no hard-coded data), save it with
-  save_tool so later tasks can reuse it.
+- Build your solution from functions. Every general calculation (growth rates, CAGR, ratios,
+  linear or log-log fits, unit conversions...) must be a parameterized function without
+  hard-coded data. If no saved tool already does it, save that function with save_tool
+  BEFORE you finish, so later tasks can reuse it. Then call it on the data.
 - In your report, include only values that appeared in printed output, plus the chart paths
   from the [charts saved] lines."""
 
@@ -138,6 +142,20 @@ class FinishingAgent(FinishingMixin, Agent):
     pass
 
 
+def saved_tools_note() -> str:
+    """Saved tools are always shown to code_manager, whatever the model decides to call."""
+    return ("SAVED TOOLS (already loaded in the sandbox, call them directly):\n"
+            + list_saved_tools.func())
+
+
+class CodeManagerTool(AgentTool):
+    """AgentTool that prepends the list of saved tools to every request."""
+
+    async def execute(self, context, **kwargs):
+        kwargs["request"] = f"{saved_tools_note()}\n\nREQUEST:\n{kwargs.get('request', '')}"
+        return await super().execute(context, **kwargs)
+
+
 class FinishingSandboxAgent(FinishingMixin, SandboxAgent):
     pass
 
@@ -164,7 +182,7 @@ class MultiAgentSystem:
         self.supervisor = FinishingAgent(
             model=llm("supervisor"), name="supervisor", max_steps=12,
             instructions=SUPERVISOR_PROMPT,
-            tools=[AgentTool(self.web_manager), AgentTool(self.code_manager)],
+            tools=[AgentTool(self.web_manager), CodeManagerTool(self.code_manager)],
         )
         self.planner = Agent(model=llm("planner"), name="planner", max_steps=2,
                              instructions=PLANNER_PROMPT)
@@ -202,9 +220,9 @@ class MultiAgentSystem:
         web = await self.web_manager.run(prompt)
         web_report = str(web.output or "NOT FOUND (web manager gave no answer)")
         code = await self.code_manager.run(
-            f"{prompt}\n\nDATA FROM WEB MANAGER:\n{web_report}\n\n"
+            f"{saved_tools_note()}\n\n{prompt}\n\nDATA FROM WEB MANAGER:\n{web_report}\n\n"
             "Compute the results, create the charts and write the final answer "
-            "(key numbers, explanation, sources, chart paths)."
+            "(full data used as a compact table, key numbers, explanation, sources, chart paths)."
         )
         answer = str(code.output or "No answer (step limit reached).")
         return answer, [f"[web_manager]\n{web_report[:3000]}", f"[code_manager]\n{answer[:3000]}"]
