@@ -1,0 +1,14 @@
+{
+  "calculate_annual_growth_rate": {
+    "signature": "calculate_annual_growth_rate(values)",
+    "description": "Calculate year-over-year percentage change (annual growth rate) from a series of values.",
+    "created_at": "2026-12-04T23:10:52",
+    "uses": 3
+  },
+  "calculate_cagr": {
+    "signature": "calculate_cagr(beginning_value, ending_value, num_years)",
+    "description": "Calculate Compound Annual Growth Rate (CAGR) given beginning value, ending value, and number of years.",
+    "created_at": "2026-12-04T23:10:55",
+    "uses": 4
+  }
+}

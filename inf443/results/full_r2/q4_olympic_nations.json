@@ -1,0 +1,54 @@
+{
+  "config_name": "full_r2",
+  "config": {
+    "model": "gpt-5-mini",
+    "sandbox": "docker",
+    "planner": true,
+    "reflector": true,
+    "supervisor": true,
+    "max_iterations": 3
+  },
+  "question_id": "q4_olympic_nations",
+  "status": "timeout",
+  "seconds": 900.01,
+  "stats": {
+    "llm_calls": 58,
+    "input_tokens": 301668,
+    "output_tokens": 59764,
+    "cost_usd": 0.19495,
+    "cost_by_agent": {
+      "planner": 0.00398,
+      "supervisor": 0.0192,
+      "web_manager": 0.10603,
+      "code_manager": 0.06255,
+      "reflector": 0.00318
+    },
+    "calls_by_agent": {
+      "planner": 1,
+      "supervisor": 6,
+      "web_manager": 28,
+      "code_manager": 22,
+      "reflector": 1
+    },
+    "llm_errors": 0,
+    "sandbox_sessions": 2,
+    "sandbox_startup_seconds": 0.015,
+    "sandbox_exec_seconds": 0.139,
+    "sandbox_executions": 6,
+    "sandbox_errors": 3
+  },
+  "judge_cost_usd": 0.0,
+  "tools_created": [
+    "linear_regression",
+    "plot_scatter_with_regression_line"
+  ],
+  "tools_reused": [],
+  "grade": {
+    "correct": false,
+    "compliance": 0.0,
+    "checks": [],
+    "charts": []
+  },
+  "trace": null,
+  "finished_at": "2026-12-05T02:35:19"
+}

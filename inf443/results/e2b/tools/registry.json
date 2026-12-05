@@ -1,0 +1,32 @@
+{
+  "compute_annual_growth_pct": {
+    "signature": "compute_annual_growth_pct(df, year_col='year', pop_col='population')",
+    "description": "Compute annual growth percent series aligned with year t from a DataFrame with population values.",
+    "created_at": "2026-12-04T23:18:59",
+    "uses": 3
+  },
+  "compute_cagr": {
+    "signature": "compute_cagr(start_value, end_value, start_year, end_year)",
+    "description": "Compute CAGR between two values and years, returns decimal CAGR.",
+    "created_at": "2026-12-04T23:25:01",
+    "uses": 1
+  },
+  "compute_ratios": {
+    "signature": "compute_ratios(heights, divisor)",
+    "description": "Compute ratios by dividing an iterable of heights by a divisor; returns list of floats.",
+    "created_at": "2026-12-04T23:30:39",
+    "uses": 1
+  },
+  "linear_regression_fit": {
+    "signature": "linear_regression_fit(x, y)",
+    "description": "Compute linear regression coefficients (slope, intercept), predicted y and R^2 using numpy.polyfit.",
+    "created_at": "2026-12-04T23:40:34",
+    "uses": 2
+  },
+  "compute_log10": {
+    "signature": "compute_log10(values)",
+    "description": "Compute base-10 logarithms for an iterable of positive numbers.",
+    "created_at": "2026-12-04T23:46:31",
+    "uses": 1
+  }
+}

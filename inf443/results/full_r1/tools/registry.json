@@ -1,0 +1,50 @@
+{
+  "compute_annual_growth_rates": {
+    "signature": "compute_annual_growth_rates(years, populations)",
+    "description": "Compute annual growth rates (%) from sequences of years and populations; returns a DataFrame with year and annual_growth_percent.",
+    "created_at": "2026-12-04T23:51:29",
+    "uses": 1
+  },
+  "compute_cagr": {
+    "signature": "compute_cagr(start_value, end_value, periods)",
+    "description": "Compute CAGR (%) given start value, end value, and number of periods.",
+    "created_at": "2026-12-04T23:51:33",
+    "uses": 3
+  },
+  "plot_annual_price": {
+    "signature": "plot_annual_price(years, prices, cagr_percent, filename)",
+    "description": "Plot annual prices vs years, annotate with CAGR, and save as PNG.",
+    "created_at": "2026-12-04T23:56:57",
+    "uses": 3
+  },
+  "compute_height_ratios": {
+    "signature": "compute_height_ratios(reference_height, heights, names=None)",
+    "description": "Compute ratios of a list of heights to a reference height and return list of dicts with optional names, heights, and rounded ratios.",
+    "created_at": "2026-12-05T00:07:42",
+    "uses": 1
+  },
+  "linear_regression_fit": {
+    "signature": "linear_regression_fit(years, values)",
+    "description": "Fit linear model y = a*x + b and return slope (a), intercept (b), R^2 and predicted values for input x array.",
+    "created_at": "2026-12-05T00:15:51",
+    "uses": 1
+  },
+  "compute_linreg_stats": {
+    "signature": "compute_linreg_stats(x, y)",
+    "description": "Compute linear regression slope, intercept, R^2 and standard errors for slope and intercept.",
+    "created_at": "2026-12-05T00:21:33",
+    "uses": 2
+  },
+  "compute_linreg_stats_runner": {
+    "signature": "compute_linreg_stats_runner(x_list, y_list)",
+    "description": "Compute linear regression slope, intercept, R^2 and standard errors for slope and intercept (runner wrapper).",
+    "created_at": "2026-12-05T00:22:58",
+    "uses": 1
+  },
+  "compute_predicted_periods": {
+    "signature": "compute_predicted_periods(m, b, a_array)",
+    "description": "Compute predicted orbital periods from log-log linear regression parameters m and b and semi-major axes a (AU).",
+    "created_at": "2026-12-05T00:25:04",
+    "uses": 1
+  }
+}

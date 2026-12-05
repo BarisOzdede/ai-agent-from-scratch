@@ -1,0 +1,80 @@
+{
+  "calculate_growth_rates": {
+    "signature": "calculate_growth_rates(df, year_col='Year', pop_col='Population', round_decimals=4)",
+    "description": "Compute year-over-year percent growth rates for population (or any numeric series), returning a DataFrame with GrowthRatePct rounded to specified decimals.",
+    "created_at": "2026-12-05T02:47:56",
+    "uses": 5
+  },
+  "compute_cagr": {
+    "signature": "compute_cagr(start_pop, end_pop, start_year, end_year)",
+    "description": "Compute CAGR (decimal) between two population values and years.",
+    "created_at": "2026-12-05T02:48:42",
+    "uses": 5
+  },
+  "create_price_df": {
+    "signature": "create_price_df(data, year_col='Year', price_col='Price')",
+    "description": "Create a price DataFrame from (year, price) data, ensuring dtypes.",
+    "created_at": "2026-12-05T02:55:37",
+    "uses": 1
+  },
+  "compute_pct_change": {
+    "signature": "compute_pct_change(df, year_col='Year', value_col='Price', round_decimals=4)",
+    "description": "Compute year-over-year percent change for a numeric series, returning DataFrame with Pct_Change column.",
+    "created_at": "2026-12-05T02:57:06",
+    "uses": 0
+  },
+  "compute_ratios": {
+    "signature": "compute_ratios(heights, divisor, round_decimals=3)",
+    "description": "Compute ratios of heights (or values) to a divisor, rounded to a given number of decimals.",
+    "created_at": "2026-12-05T03:00:30",
+    "uses": 1
+  },
+  "fit_linear_trend": {
+    "signature": "fit_linear_trend(df, x_col='Year', y_col='ParticipatingNations')",
+    "description": "Fit a linear trend to y vs x in a DataFrame and return slope, intercept, R-squared and arrays.",
+    "created_at": "2026-12-05T03:05:17",
+    "uses": 1
+  },
+  "create_scatter_with_trend": {
+    "signature": "create_scatter_with_trend(df, x_col='Year', y_col='ParticipatingNations', slope=None, intercept=None, x_range=None, filename='participating_nations_trend.png', figsize=(10, 6), title=None)",
+    "description": "Plot scatter of x vs y and overlay linear trend line; save to given filename.",
+    "created_at": "2026-12-05T03:05:49",
+    "uses": 0
+  },
+  "create_scatter_with_trend_annotated": {
+    "signature": "create_scatter_with_trend_annotated(df, x_col='Year', y_col='ParticipatingNations', slope=None, intercept=None, r_squared=None, x_range=None, filename='participating_nations_trend.png', figsize=(10, 6), title=None, annotation_loc=(0.02, 0.95))",
+    "description": "Create scatter plot with linear trend and annotate with slope, intercept (rounded) and R-squared; save to filename.",
+    "created_at": "2026-12-05T03:06:28",
+    "uses": 1
+  },
+  "fit_loglog": {
+    "signature": "fit_loglog(x, y)",
+    "description": "Fit a linear model y = m*x + b to x,y using numpy.polyfit and return slope, intercept, standard errors, covariance matrix and R^2.",
+    "created_at": "2026-12-05T03:12:34",
+    "uses": 1
+  },
+  "plot_loglog_with_fit": {
+    "signature": "plot_loglog_with_fit(x, y, labels, slope, intercept, stderr_slope, r_squared, filename='kepler_loglog_fit.png', figsize=(8, 6), title=None, annotation_loc=(0.05, 0.95))",
+    "description": "Plot log-log scatter with labeled points, best-fit line, and annotation; save to filename and return the filename.",
+    "created_at": "2026-12-05T03:13:01",
+    "uses": 3
+  },
+  "compute_confidence_interval": {
+    "signature": "compute_confidence_interval(estimate, stderr, df, alpha=0.05)",
+    "description": "Compute two-sided t-based confidence interval for an estimate given stderr and df.",
+    "created_at": "2026-12-05T03:16:35",
+    "uses": 2
+  },
+  "fit_loglog_local": {
+    "signature": "fit_loglog_local(x, y)",
+    "description": "Fit linear model y = m*x + b to x,y and return slope, intercept, standard errors, covariance matrix and R^2.",
+    "created_at": "2026-12-05T03:17:59",
+    "uses": 1
+  },
+  "compute_log10_lists": {
+    "signature": "compute_log10_lists(a_list, P_list)",
+    "description": "Compute log10 of a and P lists and return them.",
+    "created_at": "2026-12-05T03:18:57",
+    "uses": 0
+  }
+}

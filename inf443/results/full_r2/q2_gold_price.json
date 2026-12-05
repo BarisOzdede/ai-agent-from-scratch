@@ -1,0 +1,55 @@
+{
+  "config_name": "full_r2",
+  "config": {
+    "model": "gpt-5-mini",
+    "sandbox": "docker",
+    "planner": true,
+    "reflector": true,
+    "supervisor": true,
+    "max_iterations": 3
+  },
+  "question_id": "q2_gold_price",
+  "status": "timeout",
+  "seconds": 900.02,
+  "stats": {
+    "llm_calls": 43,
+    "input_tokens": 348781,
+    "output_tokens": 67387,
+    "cost_usd": 0.22197,
+    "cost_by_agent": {
+      "planner": 0.00413,
+      "supervisor": 0.02132,
+      "web_manager": 0.07434,
+      "code_manager": 0.12218
+    },
+    "calls_by_agent": {
+      "planner": 1,
+      "supervisor": 4,
+      "web_manager": 22,
+      "code_manager": 16
+    },
+    "llm_errors": 0,
+    "sandbox_sessions": 2,
+    "sandbox_startup_seconds": 0.015,
+    "sandbox_exec_seconds": 0.049,
+    "sandbox_executions": 6,
+    "sandbox_errors": 4
+  },
+  "judge_cost_usd": 0.0,
+  "tools_created": [
+    "compute_annual_averages",
+    "compute_yoy_percent_change",
+    "parse_monthly_string_to_lists"
+  ],
+  "tools_reused": [
+    "compute_cagr"
+  ],
+  "grade": {
+    "correct": false,
+    "compliance": 0.0,
+    "checks": [],
+    "charts": []
+  },
+  "trace": null,
+  "finished_at": "2026-12-05T02:16:43"
+}

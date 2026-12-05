@@ -1,0 +1,44 @@
+{
+  "compute_annual_growth_rates": {
+    "signature": "compute_annual_growth_rates(years, populations)",
+    "description": "Compute annual growth rates (%) given lists of years and populations; returns a pandas DataFrame.",
+    "created_at": "2026-12-05T01:01:37",
+    "uses": 1
+  },
+  "compute_cagr": {
+    "signature": "compute_cagr(start_value, end_value, periods)",
+    "description": "Compute CAGR (%) given start, end values and number of periods (years).",
+    "created_at": "2026-12-05T01:01:41",
+    "uses": 3
+  },
+  "compute_annual_averages": {
+    "signature": "compute_annual_averages(dates, prices)",
+    "description": "Compute annual arithmetic averages from monthly date strings and prices.",
+    "created_at": "2026-12-05T01:07:44",
+    "uses": 2
+  },
+  "compute_yoy_percent": {
+    "signature": "compute_yoy_percent(years, annual_values)",
+    "description": "Compute year-over-year percent changes from annual values; returns list of (year,yoy_percent).",
+    "created_at": "2026-12-05T01:08:47",
+    "uses": 1
+  },
+  "compute_ratios": {
+    "signature": "compute_ratios(heights, reference_height)",
+    "description": "Compute ratios of given heights to a reference height (parameterized).",
+    "created_at": "2026-12-05T01:14:57",
+    "uses": 1
+  },
+  "compute_linear_regression": {
+    "signature": "compute_linear_regression(x, y)",
+    "description": "Compute linear least-squares fit (slope, intercept, R^2, predicted values) for input x and y arrays.",
+    "created_at": "2026-12-05T01:28:52",
+    "uses": 2
+  },
+  "fit_loglog_polyfit": {
+    "signature": "fit_loglog_polyfit(x, y)",
+    "description": "Fit a power law on log-log data using np.polyfit with covariance; returns fit parameters, uncertainties, predicted log-values and R^2.",
+    "created_at": "2026-12-05T01:33:45",
+    "uses": 2
+  }
+}

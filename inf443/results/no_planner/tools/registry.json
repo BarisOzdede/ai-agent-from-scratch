@@ -1,0 +1,50 @@
+{
+  "compute_annual_growth_rates": {
+    "signature": "compute_annual_growth_rates(populations)",
+    "description": "Compute year-over-year annual growth rates (%) from a sequence of population values.",
+    "created_at": "2026-12-05T00:29:01",
+    "uses": 3
+  },
+  "compute_cagr": {
+    "signature": "compute_cagr(start_value, end_value, periods)",
+    "description": "Compute CAGR given start and end values and number of periods (years). Returns decimal fraction.",
+    "created_at": "2026-12-05T00:34:02",
+    "uses": 2
+  },
+  "compute_annual_growth_rates_from_series": {
+    "signature": "compute_annual_growth_rates_from_series(values)",
+    "description": "Compute YoY percent changes from a list of values; first element is None.",
+    "created_at": "2026-12-05T00:34:48",
+    "uses": 1
+  },
+  "compute_ararat_equivalents": {
+    "signature": "compute_ararat_equivalents(base_height, heights_dict)",
+    "description": "Compute ratios of mountains to a base mountain height.",
+    "created_at": "2026-12-05T00:39:44",
+    "uses": 3
+  },
+  "plot_ratios_horizontal_bar": {
+    "signature": "plot_ratios_horizontal_bar(items, output_filename=None, title=None, xlabel=None)",
+    "description": "Plot horizontal bar chart of name-ratio items. Returns fig, ax, bars. Does not save file.",
+    "created_at": "2026-12-05T00:44:10",
+    "uses": 1
+  },
+  "linear_trend_fit": {
+    "signature": "linear_trend_fit(x, y)",
+    "description": "Compute linear least-squares slope, intercept, and R^2 for x and y arrays.",
+    "created_at": "2026-12-05T00:51:50",
+    "uses": 2
+  },
+  "_placeholder_do_not_use": {
+    "signature": "_placeholder_do_not_use()",
+    "description": "Placeholder",
+    "created_at": "2026-12-05T00:52:26",
+    "uses": 0
+  },
+  "perform_loglog_fit": {
+    "signature": "perform_loglog_fit(x, y)",
+    "description": "Fit log10(y) = m*log10(x) + b and return slope, intercept, covariance and standard errors, plus log arrays and predicted logy.",
+    "created_at": "2026-12-05T00:56:11",
+    "uses": 4
+  }
+}

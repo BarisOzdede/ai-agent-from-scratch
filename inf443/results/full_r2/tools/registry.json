@@ -1,0 +1,56 @@
+{
+  "compute_annual_growth_rates": {
+    "signature": "compute_annual_growth_rates(years, populations, decimals=4)",
+    "description": "Compute annual growth rates (percent) for a list of years and populations; returns tuples (year, population, growth_rate_or_None). Rounded to given decimals.",
+    "created_at": "2026-12-05T02:00:03",
+    "uses": 2
+  },
+  "compute_cagr": {
+    "signature": "compute_cagr(start_value, end_value, periods, decimals=4)",
+    "description": "Compute CAGR between start_value and end_value over given number of periods, return percent rounded to decimals.",
+    "created_at": "2026-12-05T02:00:07",
+    "uses": 5
+  },
+  "compute_annual_averages": {
+    "signature": "compute_annual_averages(dates, prices)",
+    "description": "Compute annual averages from monthly date and price series; returns dict year->avg and sorted year list.",
+    "created_at": "2026-12-05T02:09:27",
+    "uses": 3
+  },
+  "compute_yoy_percent_change": {
+    "signature": "compute_yoy_percent_change(years, annual_values)",
+    "description": "Compute YoY percent changes for annual series; returns list of (year, yoy_percent_or_None).",
+    "created_at": "2026-12-05T02:11:35",
+    "uses": 2
+  },
+  "parse_monthly_string_to_lists": {
+    "signature": "parse_monthly_string_to_lists(data_str)",
+    "description": "Parse monthly CSV string into lists of pandas Timestamps and float prices.",
+    "created_at": "2026-12-05T02:15:20",
+    "uses": 1
+  },
+  "compute_ratios": {
+    "signature": "compute_ratios(heights, reference_height)",
+    "description": "Compute ratios of a list of numeric heights to a reference height; returns list of floats in same order.",
+    "created_at": "2026-12-05T02:19:16",
+    "uses": 1
+  },
+  "linear_regression": {
+    "signature": "linear_regression(x, y)",
+    "description": "Fit a linear regression y = m*x + b and return slope, intercept, and R^2 (m, b, r2).",
+    "created_at": "2026-12-05T02:24:12",
+    "uses": 3
+  },
+  "plot_scatter_with_regression_line": {
+    "signature": "plot_scatter_with_regression_line(x, y, m, b, xmin, xmax, xlabel, ylabel, title, filename)",
+    "description": "Plot scatter with regression line and save to a PNG file.",
+    "created_at": "2026-12-05T02:26:58",
+    "uses": 2
+  },
+  "compute_log10": {
+    "signature": "compute_log10(values)",
+    "description": "Compute base-10 logarithm of a list of numeric values; returns list of floats.",
+    "created_at": "2026-12-05T02:43:36",
+    "uses": 1
+  }
+}
