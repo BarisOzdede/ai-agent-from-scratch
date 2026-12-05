@@ -35,7 +35,7 @@
     "sandbox_executions": 4,
     "sandbox_errors": 1
   },
-  "judge_cost_usd": 0.00253,
+  "judge_cost_usd": 0.00266,
   "tools_created": [
     "compute_ararat_equivalents",
     "plot_ratios_horizontal_bar"
@@ -49,30 +49,32 @@
         "kind": "numeric",
         "criterion": "The five mountains are Everest, K2, Kangchenjunga, Lhotse and Makalu with heights of about 8849, 8611, 8586, 8516 and 8485 m (accept +/-10 m).",
         "met": true,
-        "note": "Met: The answer lists Everest (8848.86 m), K2 (8611 m), Kangchenjunga (8586 m), Lhotse (8516 m) and Makalu (8485 m) — all within ±10 m of the specified reference values."
+        "note": "Matches the five named mountains and their heights: Everest 8848.86, K2 8611, Kangchenjunga 8586, Lhotse 8516, Makalu 8485 — all within ±10 m of the reference values."
       },
       {
         "kind": "numeric",
         "criterion": "The Ararat ratios are about 1.72, 1.68, 1.67, 1.66 and 1.65 (accept +/-0.01).",
         "met": true,
-        "note": "Met: The computed Ararat ratios are 1.7226, 1.6763, 1.6714, 1.6578 and 1.6517 which match the target ratios (1.72, 1.68, 1.67, 1.66, 1.65) within ±0.01."
+        "note": "Computed Ararat (5137 m) ratios are Everest 1.7226, K2 1.6763, Kangchenjunga 1.6714, Lhotse 1.6578, Makalu 1.6517 — each within ±0.01 of the target ratios."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Met: Data sources are named with page titles and URLs for each mountain and Mount Ararat (Wikipedia pages listed)."
+        "note": "Data sources are named with URLs for each mountain (Wikipedia pages listed for Everest, K2, Kangchenjunga, Lhotse, Makalu, and Mount Ararat)."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
-        "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/3e4a3aafc38d/chart_1.png"
+        "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/3e4a3aafc38d/chart_1.png, /home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/c869d24a2b7a/chart_1.png"
       }
     ],
     "charts": [
-      "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/3e4a3aafc38d/chart_1.png"
-    ]
+      "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/3e4a3aafc38d/chart_1.png",
+      "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/c869d24a2b7a/chart_1.png"
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

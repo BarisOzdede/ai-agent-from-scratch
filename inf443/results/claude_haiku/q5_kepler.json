@@ -37,7 +37,7 @@
     "sandbox_executions": 3,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.00199,
+  "judge_cost_usd": 0.00176,
   "tools_created": [],
   "tools_reused": [],
   "grade": {
@@ -48,30 +48,31 @@
         "kind": "numeric",
         "criterion": "Values for all 8 planets match NASA data within +/-2% (e.g. Earth 1 AU / 1 yr, Jupiter about 5.20 AU / 11.86 yr, Neptune about 30.07 AU / 164.8 yr).",
         "met": true,
-        "note": "All 8 planets have semi-major axes and periods listed; these values match standard NASA values (examples given) within ±2%, e.g., Earth 1 AU/1 yr, Jupiter 5.2028 AU/11.8616 yr, Neptune 30.0689 AU/164.7734 yr."
+        "note": "All 8 planets listed with semi-major axes and periods that match typical NASA values within ±2% (values provided such as Earth 1.0000 AU/1.00000 yr, Jupiter 5.2028 AU/11.8616 yr, Neptune 30.0689 AU/164.7734 yr)."
       },
       {
         "kind": "numeric",
         "criterion": "The log-log fit slope is about 1.5 (accept 1.48 to 1.52) and is stated to confirm Kepler's third law.",
         "met": true,
-        "note": "The reported log-log fit slope is 1.499803 (within the accepted 1.48–1.52 range) and the answer explicitly states this verifies Kepler’s third law."
+        "note": "The answer gives a fitted slope of 1.499803 and explicitly states this confirms Kepler's third law (slope ≈ 1.5), which lies within the accepted range 1.48–1.52."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Two data sources are explicitly named with URLs: Johnston's Archive and Seligman's Planetary Data Table."
+        "note": "Two external data sources are named with URLs: Johnston's Archive and Seligman's Planetary Data Table."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/1d3fb1ced0ed/chart_1.png"
       }
     ],
     "charts": [
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/1d3fb1ced0ed/chart_1.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

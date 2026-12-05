@@ -35,26 +35,26 @@
     "sandbox_executions": 3,
     "sandbox_errors": 3
   },
-  "judge_cost_usd": 0.00199,
+  "judge_cost_usd": 0.00335,
   "tools_created": [
     "fit_loglog_polyfit"
   ],
   "tools_reused": [],
   "grade": {
     "correct": false,
-    "compliance": 0.75,
+    "compliance": 0.5,
     "checks": [
       {
         "kind": "numeric",
         "criterion": "Values for all 8 planets match NASA data within +/-2% (e.g. Earth 1 AU / 1 yr, Jupiter about 5.20 AU / 11.86 yr, Neptune about 30.07 AU / 164.8 yr).",
-        "met": true,
-        "note": "Values for all 8 planets are given and match standard NASA values (examples in the criterion) within ±2%; e.g. Earth 1 AU/1 yr, Jupiter 5.2028 AU/11.8616 yr, Neptune 30.0689 AU/164.7734 yr — all within tolerance."
+        "met": false,
+        "note": "Answer uses Johnstons Archive data, not NASA, and does not state comparisons to NASA values for all 8 planets; although Earth/Jupiter/Neptune values match the example references, the criterion required explicit match to NASA within ±2% which is not shown."
       },
       {
         "kind": "numeric",
         "criterion": "The log-log fit slope is about 1.5 (accept 1.48 to 1.52) and is stated to confirm Kepler's third law.",
         "met": true,
-        "note": "Fitted slope m = 1.49980271 (uncertainty ~2.59e-05) is within the accepted range 1.48–1.52 and the answer explicitly states this confirms Kepler's third law (T ∝ a^{3/2})."
+        "note": "Reported slope m = 1.49980271, well within the accepted range 1.48–1.52, and the answer explicitly states this confirms Kepler's third law (T ∝ a^{3/2})."
       },
       {
         "kind": "sources",
@@ -64,12 +64,13 @@
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

@@ -37,7 +37,7 @@
     "sandbox_executions": 5,
     "sandbox_errors": 2
   },
-  "judge_cost_usd": 0.0028,
+  "judge_cost_usd": 0.00347,
   "tools_created": [
     "plot_annual_price"
   ],
@@ -53,34 +53,35 @@
         "kind": "numeric",
         "criterion": "Annual average prices cover every year 2010-2024, with 2010 about $1,225 and 2024 about $2,386 per ounce (accept +/-4%).",
         "met": true,
-        "note": "Annual averages provided for each year 2010–2024; 2010=1230.75 and 2024=2404.58, both within the ±4% tolerance of the stated reference values."
+        "note": "Yes — the table includes every year 2010–2024; 2010=1230.75 (within ±4% of $1,225) and 2024=2404.58 (within ±4% of $2,386)."
       },
       {
         "kind": "numeric",
         "criterion": "The 2010-2024 CAGR is reported as about 4.9% (accept 4.5% to 5.3%).",
         "met": true,
-        "note": "CAGR reported as 4.9002%, which falls within the accepted range of 4.5%–5.3%."
+        "note": "Yes — the answer reports CAGR = 4.9002%, which lies between 4.5% and 5.3%."
       },
       {
         "kind": "coverage",
         "criterion": "Yearly % changes are computed for the years in the range.",
         "met": true,
-        "note": "Yearly percent changes are computed for the range (2011–2024 shown numerically; 2010 correctly marked NaN) using the stated formula and the provided annual values."
+        "note": "Yes — yearly percent changes are provided for the range (2011–2024 calculated; 2010 = NaN) and the values match the provided prices."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Data source is named explicitly: 'Gold Prices - 100 Year Historical Chart — https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart'."
+        "note": "Yes — the data source is named with page title and exact URL: \"Gold Prices - 100 Year Historical Chart — https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart\"."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

@@ -35,7 +35,7 @@
     "sandbox_executions": 2,
     "sandbox_errors": 1
   },
-  "judge_cost_usd": 0.00265,
+  "judge_cost_usd": 0.002,
   "tools_created": [
     "perform_log_log_fit"
   ],
@@ -48,30 +48,31 @@
         "kind": "numeric",
         "criterion": "Values for all 8 planets match NASA data within +/-2% (e.g. Earth 1 AU / 1 yr, Jupiter about 5.20 AU / 11.86 yr, Neptune about 30.07 AU / 164.8 yr).",
         "met": true,
-        "note": "All eight planets have semimajor axes and orbital periods listed; the values match standard NASA/NSSDC numbers (examples: Earth 1 AU/1 yr, Jupiter 5.203... AU/11.862 yr, Neptune 30.16 AU/164.8 yr) within the ±2% tolerance."
+        "note": "All eight semi-major axes and orbital periods are present and match NASA/NSSDC values within ±2% (examples: Earth 1 AU/1 yr, Jupiter 5.20336 AU/11.862 yr, Neptune 30.1613 AU/164.8 yr)."
       },
       {
         "kind": "numeric",
         "criterion": "The log-log fit slope is about 1.5 (accept 1.48 to 1.52) and is stated to confirm Kepler's third law.",
         "met": true,
-        "note": "The reported log10 fit slope is 1.499197 ± 0.000541 (within the accepted 1.48–1.52 range) and the answer explicitly states this confirms Kepler’s third law (P ∝ a^{3/2})."
+        "note": "The reported log10 fit slope m = 1.499197 ± 0.000541 lies within the accepted range 1.48–1.52 and the answer explicitly states this confirms Kepler's third law (P ∝ a^(3/2))."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "A data source is named and URLs are provided (NSSDC/NASA Planetary Fact Sheet and individual planet fact pages, plus Wikipedia for orbital periods)."
+        "note": "A named data source and URLs are provided (NSSDC/NASA Planetary Fact Sheet and individual NSSDC pages; Wikipedia also cited for orbital period)."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/1d600e5dad9f/chart_1.png"
       }
     ],
     "charts": [
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/1d600e5dad9f/chart_1.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

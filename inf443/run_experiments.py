@@ -38,8 +38,7 @@ load_dotenv()
 RESULTS_DIR = Path(__file__).resolve().parent / "results"
 QUESTION_TIMEOUT = 15 * 60  # seconds
 
-# Order matters: the two configurations never tested end-to-end run first,
-# so problems with Anthropic or E2B show up early.
+
 EXPERIMENTS: dict[str, SystemConfig] = {
     "claude_haiku":  SystemConfig(model="anthropic/claude-haiku-4-5"),     # task 5
     "e2b":           SystemConfig(sandbox="e2b"),                          # task 6

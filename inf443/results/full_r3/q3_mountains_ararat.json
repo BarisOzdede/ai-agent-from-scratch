@@ -37,7 +37,7 @@
     "sandbox_executions": 2,
     "sandbox_errors": 1
   },
-  "judge_cost_usd": 0.00232,
+  "judge_cost_usd": 0.0021,
   "tools_created": [
     "compute_ratios"
   ],
@@ -50,30 +50,31 @@
         "kind": "numeric",
         "criterion": "The five mountains are Everest, K2, Kangchenjunga, Lhotse and Makalu with heights of about 8849, 8611, 8586, 8516 and 8485 m (accept +/-10 m).",
         "met": true,
-        "note": "Heights provided match the five listed peaks (Everest 8848.86, K2 8611, Kangchenjunga 8586, Lhotse 8516, Makalu 8485 m) — all within ±10 m of the reference values."
+        "note": "Criterion 1: Met — Answer lists Everest, K2, Kangchenjunga, Lhotse, Makalu with heights 8848.86, 8611, 8586, 8516, 8485 m (all within ±10 m of the target values)."
       },
       {
         "kind": "numeric",
         "criterion": "The Ararat ratios are about 1.72, 1.68, 1.67, 1.66 and 1.65 (accept +/-0.01).",
         "met": true,
-        "note": "Ratios given (1.723, 1.676, 1.671, 1.658, 1.652) are within ±0.01 of the target ratios (1.72, 1.68, 1.67, 1.66, 1.65)."
+        "note": "Criterion 2: Met — Provided ratios 1.723, 1.676, 1.671, 1.658, 1.652 fall within ±0.01 of 1.72, 1.68, 1.67, 1.66, 1.65 respectively."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Data sources are named: Wikipedia pages/URLs for Mount Everest, K2, Kangchenjunga, Lhotse, and Makalu are listed in the answer."
+        "note": "Criterion 3: Met — The answer names data sources and provides Wikipedia URLs for each mountain."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/6986d4c5820d/chart_2.png"
       }
     ],
     "charts": [
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/6986d4c5820d/chart_2.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

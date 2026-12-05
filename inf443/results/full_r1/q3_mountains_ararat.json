@@ -37,7 +37,7 @@
     "sandbox_executions": 3,
     "sandbox_errors": 1
   },
-  "judge_cost_usd": 0.00222,
+  "judge_cost_usd": 0.00552,
   "tools_created": [
     "compute_height_ratios"
   ],
@@ -50,30 +50,31 @@
         "kind": "numeric",
         "criterion": "The five mountains are Everest, K2, Kangchenjunga, Lhotse and Makalu with heights of about 8849, 8611, 8586, 8516 and 8485 m (accept +/-10 m).",
         "met": false,
-        "note": "Mostly met for four mountains (Everest 8848.86, K2 8611, Kangchenjunga 8586, Lhotse 8516 all within ±10 m of the required values) but Makalu is listed as 8,463 m in the answer, which is 22 m lower than the required ~8,485 m and thus outside the ±10 m tolerance — criterion not met."
+        "note": "Criterion 1 NOT met: Four mountains (Everest 8848.86, K2 8611, Kangchenjunga 8586, Lhotse 8516) are within the ±10 m tolerance, but Makalu is given as 8,463 m in the ANSWER, which is 22 m lower than the target 8,485 m and outside the ±10 m allowance."
       },
       {
         "kind": "numeric",
         "criterion": "The Ararat ratios are about 1.72, 1.68, 1.67, 1.66 and 1.65 (accept +/-0.01).",
         "met": true,
-        "note": "The answer provides the five ratios as 1.72, 1.68, 1.67, 1.66 and 1.65, which match the required values within ±0.01."
+        "note": "Criterion 2 met: The ANSWER lists ratios 1.72, 1.68, 1.67, 1.66 and 1.65 computed using Mount Ararat = 5,137 m; each ratio is within ±0.01 of the required values (rounding to two decimals as shown)."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "The answer names multiple data sources and provides URLs/page titles for each mountain and for Mount Ararat, satisfying the sourcing requirement."
+        "note": "Criterion 3 met: The ANSWER provides named data sources (page titles and URLs) for each mountain and for Mount Ararat."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/3dc8d7cca7f6/chart_1.png"
       }
     ],
     "charts": [
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/3dc8d7cca7f6/chart_1.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

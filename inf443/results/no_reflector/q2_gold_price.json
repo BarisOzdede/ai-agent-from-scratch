@@ -35,7 +35,7 @@
     "sandbox_executions": 3,
     "sandbox_errors": 2
   },
-  "judge_cost_usd": 0.00241,
+  "judge_cost_usd": 0.00186,
   "tools_created": [
     "compute_annual_averages",
     "compute_yoy_percent"
@@ -51,34 +51,35 @@
         "kind": "numeric",
         "criterion": "Annual average prices cover every year 2010-2024, with 2010 about $1,225 and 2024 about $2,386 per ounce (accept +/-4%).",
         "met": true,
-        "note": "Annual averages are provided for every year 2010–2024; 2010 = 1230.75 and 2024 = 2404.5775, both within the ±4% tolerance of the target values."
+        "note": "Annual averages are provided for every year 2010–2024 (values listed). 2010 = 1230.75 (within ±4% of ~$1,225) and 2024 = 2404.58 (within ±4% of ~$2,386)."
       },
       {
         "kind": "numeric",
         "criterion": "The 2010-2024 CAGR is reported as about 4.9% (accept 4.5% to 5.3%).",
         "met": true,
-        "note": "CAGR reported as 4.90%, which lies inside the acceptable range (4.5%–5.3%)."
+        "note": "CAGR is reported as 4.90%, which lies inside the acceptable range 4.5%–5.3%."
       },
       {
         "kind": "coverage",
         "criterion": "Yearly % changes are computed for the years in the range.",
         "met": true,
-        "note": "Year-over-year percent changes are computed and listed for 2011–2024, with the computation method stated."
+        "note": "Year-over-year percent changes are listed for 2011–2024 and the method (current/previous−1) is described, so YoY changes were computed for the range."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Data source is explicitly named: Macrotrends page 'Gold Prices - 100 Year Historical Chart' with the URL provided."
+        "note": "The data source is named: Macrotrends page title and URL (Gold Prices - 100 Year Historical Chart — https://www.macrotrends.net/1333/historical-gold-prices-100-year-chart)."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

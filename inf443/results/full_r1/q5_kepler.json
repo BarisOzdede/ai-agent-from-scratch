@@ -37,7 +37,7 @@
     "sandbox_executions": 7,
     "sandbox_errors": 4
   },
-  "judge_cost_usd": 0.0026,
+  "judge_cost_usd": 0.00253,
   "tools_created": [
     "compute_linreg_stats",
     "compute_linreg_stats_runner",
@@ -52,28 +52,29 @@
         "kind": "numeric",
         "criterion": "Values for all 8 planets match NASA data within +/-2% (e.g. Earth 1 AU / 1 yr, Jupiter about 5.20 AU / 11.86 yr, Neptune about 30.07 AU / 164.8 yr).",
         "met": true,
-        "note": "Criterion 1 met — The answer lists semi-major axes and orbital periods for all eight planets taken from the NASA/GSFC Planetary Fact Sheet; the provided values (e.g., Earth 1.0/1.0, Jupiter 5.20/11.9, Neptune 30.18/163.7) are within the ±2% tolerance relative to the cited NASA examples."
+        "note": "Values for all 8 planets are explicitly taken from the cited NASA/GSFC Planetary Fact Sheet and the numeric entries shown (a and P for Mercury through Neptune) match the source to within rounding and well inside ±2%."
       },
       {
         "kind": "numeric",
         "criterion": "The log-log fit slope is about 1.5 (accept 1.48 to 1.52) and is stated to confirm Kepler's third law.",
         "met": true,
-        "note": "Criterion 2 met — The reported log–log fit slope m = 1.497568 lies inside the accepted range 1.48–1.52, and the answer explicitly relates this result to Kepler's third law (with a brief statistical caveat)."
+        "note": "Reported fit slope m = 1.497568 lies within the accepted range 1.48–1.52; the answer explicitly compares it to 1.5 and states it confirms Kepler’s third law (with a small statistical remark)."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Criterion 3 met — The data source is named and a URL is given: \"Planetary Fact Sheet — Values compared to Earth\" (https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html)."
+        "note": "The data source is named with page title and exact URL: 'Planetary Fact Sheet — Values compared to Earth' (NSSDC/GSFC) https://nssdc.gsfc.nasa.gov/planetary/factsheet/planet_table_ratio.html."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

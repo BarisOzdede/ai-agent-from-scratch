@@ -1,9 +1,3 @@
-"""Quick check of step 3 (no LLM, free).
-
-    uv run python -m inf443.try_tools docker
-    uv run python -m inf443.try_tools e2b
-"""
-
 import asyncio
 import sys
 

@@ -37,7 +37,7 @@
     "sandbox_executions": 3,
     "sandbox_errors": 2
   },
-  "judge_cost_usd": 0.00254,
+  "judge_cost_usd": 0.00178,
   "tools_created": [
     "create_price_df",
     "compute_pct_change"
@@ -54,34 +54,35 @@
         "kind": "numeric",
         "criterion": "Annual average prices cover every year 2010-2024, with 2010 about $1,225 and 2024 about $2,386 per ounce (accept +/-4%).",
         "met": true,
-        "note": "Annual averages are provided for each year 2010–2024; 2010 = $1,224.20 and 2024 = $2,386.00, both within the ±4% tolerance."
+        "note": "All years 2010–2024 are present; 2010 = 1224.20 and 2024 = 2386.00 — both within the ±4% tolerance of the requested benchmarks."
       },
       {
         "kind": "numeric",
         "criterion": "The 2010-2024 CAGR is reported as about 4.9% (accept 4.5% to 5.3%).",
         "met": true,
-        "note": "CAGR is reported as 4.8821%, which lies inside the accepted 4.5%–5.3% range."
+        "note": "CAGR is reported as 4.8821%, which lies within the accepted 4.5%–5.3% range."
       },
       {
         "kind": "coverage",
         "criterion": "Yearly % changes are computed for the years in the range.",
         "met": true,
-        "note": "Year-over-year percent changes are computed and listed for the years in the range (2010 shown as NaN)."
+        "note": "Year-over-year percent changes are computed and listed for 2011–2024 (2010 shown as NaN)."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Sources are named with page titles and URLs for the data used."
+        "note": "The answer lists exact data sources with page titles and URLs for the annual averages."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

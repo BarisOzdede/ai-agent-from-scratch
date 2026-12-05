@@ -37,7 +37,7 @@
     "sandbox_executions": 1,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.0027,
+  "judge_cost_usd": 0.00148,
   "tools_created": [
     "compute_ratios"
   ],
@@ -50,23 +50,23 @@
         "kind": "numeric",
         "criterion": "The five mountains are Everest, K2, Kangchenjunga, Lhotse and Makalu with heights of about 8849, 8611, 8586, 8516 and 8485 m (accept +/-10 m).",
         "met": true,
-        "note": "Lists Everest 8848.86, K2 8611, Kangchenjunga 8586, Lhotse 8516, Makalu 8485 — all within ±10 m of the reference heights."
+        "note": "Heights provided match the five named peaks and are within the ±10 m tolerance (Everest 8848.86, K2 8611, Kangchenjunga 8586, Lhotse 8516, Makalu 8485)."
       },
       {
         "kind": "numeric",
         "criterion": "The Ararat ratios are about 1.72, 1.68, 1.67, 1.66 and 1.65 (accept +/-0.01).",
         "met": true,
-        "note": "Provides computed ratios (1.7226→1.72, 1.6763→1.68, 1.6714→1.67, 1.6578→1.66, 1.6517→1.65) which are within ±0.01 of the target values."
+        "note": "Computed Ararat ratios are given and match the target values within ±0.01 (Everest 1.7226→1.72, K2 1.6763→1.68, Kangchenjunga 1.6714→1.67, Lhotse 1.6578→1.66, Makalu 1.6517→1.65)."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Data sources are named with page titles and URLs (Wikipedia pages listed for each mountain)."
+        "note": "Data sources are named with page titles and URLs (Wikipedia pages for each mountain and Mount Ararat are listed)."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifdjjxzj00mx/chart_1.png, /home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifdjjxzj00mx/chart_2.png"
       }
@@ -74,7 +74,8 @@
     "charts": [
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifdjjxzj00mx/chart_1.png",
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifdjjxzj00mx/chart_2.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

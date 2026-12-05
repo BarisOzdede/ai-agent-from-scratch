@@ -37,7 +37,7 @@
     "sandbox_executions": 1,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.00169,
+  "judge_cost_usd": 0.00196,
   "tools_created": [
     "compute_log10"
   ],
@@ -52,23 +52,23 @@
         "kind": "numeric",
         "criterion": "Values for all 8 planets match NASA data within +/-2% (e.g. Earth 1 AU / 1 yr, Jupiter about 5.20 AU / 11.86 yr, Neptune about 30.07 AU / 164.8 yr).",
         "met": true,
-        "note": "Values for all eight planets are provided and match standard NASA values within ±2% (e.g., Earth 1 AU/1 yr, Jupiter 5.203 AU/11.86 yr, Neptune 30.069 AU/164.79 yr)."
+        "note": "Criterion 1: Met. The answer lists semimajor axes and periods for all eight planets (e.g., Earth 1 AU/1 yr, Jupiter 5.203 AU/11.86 yr, Neptune 30.069 AU/164.79 yr) that match standard NASA/JPL values to within the ±2% tolerance."
       },
       {
         "kind": "numeric",
         "criterion": "The log-log fit slope is about 1.5 (accept 1.48 to 1.52) and is stated to confirm Kepler's third law.",
         "met": true,
-        "note": "Reported log-log fit slope = 1.4997248558 (within accepted 1.48–1.52) and the answer explicitly states this confirms Kepler's third law."
+        "note": "Criterion 2: Met. The provided log-log fit slope is 1.499724855801526 (within the accepted 1.48–1.52 range) and the text explicitly states this confirms Kepler's third law (P ∝ a^{3/2})."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "A data source is given: \"Orbital Properties and Year Lengths of Solar System Bodies\" — https://www.physics.unlv.edu/~jeffery/astro/solar_system/table_solar_system_planets.html"
+        "note": "Criterion 3: Met. The answer names and cites a data source: “Orbital Properties and Year Lengths of Solar System Bodies” — https://www.physics.unlv.edu/~jeffery/astro/solar_system/table_solar_system_planets.html."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifyzo7sfbbin/chart_1.png, /home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifyzo7sfbbin/chart_2.png, /home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifyzo7sfbbin/chart_3.png, /home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifyzo7sfbbin/chart_4.png"
       }
@@ -78,7 +78,8 @@
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifyzo7sfbbin/chart_2.png",
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifyzo7sfbbin/chart_3.png",
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_ifyzo7sfbbin/chart_4.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

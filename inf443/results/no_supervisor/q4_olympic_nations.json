@@ -35,7 +35,7 @@
     "sandbox_executions": 1,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.00341,
+  "judge_cost_usd": 0.00225,
   "tools_created": [
     "fit_linear_regression",
     "plot_with_linear_trend"
@@ -49,36 +49,37 @@
         "kind": "numeric",
         "criterion": "Nation counts are given for all 17 Games 1960-2024 and match Wikipedia within +/-2 (e.g. 1960: 83-84, 1976: 92, 1980: 80, 1984: 140, 2000: 199, 2024: 206).",
         "met": true,
-        "note": "All 17 editions 1960–2024 are listed; counts match Wikipedia within ±2 for each entry (examples match: 1960=83, 1976=92, 1980=80, 1984=140, 2000=199, 2024=204; maximum difference ≤2)."
+        "note": "All 17 years 1960–2024 are listed with nation counts; counts match the examples and are within the +/-2 tolerance (e.g., 1960:83, 1976:92, 1980:80, 1984:140, 2000:199, 2024:204)."
       },
       {
         "kind": "numeric",
         "criterion": "The linear trend slope is about 2.3 nations per year (accept 2.0 to 2.6 per year, or 8 to 10.5 per Games).",
         "met": true,
-        "note": "Slope reported as 2.27389705882353 nations/year, which falls within the accepted range 2.0–2.6 (or 8–10.5 per Games)."
+        "note": "Reported linear regression slope = 2.27389705882353, which lies inside the accepted range 2.0–2.6 nations/year."
       },
       {
         "kind": "coverage",
         "criterion": "All 17 Games are included, including the boycott years 1976, 1980 and 1984.",
         "met": true,
-        "note": "All 17 Games are present, including the boycott years 1976, 1980, and 1984."
+        "note": "The table includes the boycott years 1976, 1980, and 1984 among the 17 Games."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Sources are named: primary ThisSportLife URL and secondary Wikipedia and Olympedia pages were listed."
+        "note": "A primary source URL (ThisSportLife) and secondary sources (Wikipedia, Olympedia) are explicitly named."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/d317d5e5a817/chart_1.png"
       }
     ],
     "charts": [
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/d317d5e5a817/chart_1.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

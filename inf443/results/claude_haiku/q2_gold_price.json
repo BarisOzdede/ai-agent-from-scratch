@@ -37,7 +37,7 @@
     "sandbox_executions": 10,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.00215,
+  "judge_cost_usd": 0.00318,
   "tools_created": [],
   "tools_reused": [
     "calculate_annual_growth_rate",
@@ -51,34 +51,35 @@
         "kind": "numeric",
         "criterion": "Annual average prices cover every year 2010-2024, with 2010 about $1,225 and 2024 about $2,386 per ounce (accept +/-4%).",
         "met": true,
-        "note": "Annual averages listed for each year 2010–2024; 2010 = $1,225 and 2024 = $2,386 exactly, which is within the ±4% tolerance."
+        "note": "Met — Table lists every year 2010–2024 and gives 2010 = $1,225 and 2024 = $2,386, both within the ±4% tolerance specified."
       },
       {
         "kind": "numeric",
         "criterion": "The 2010-2024 CAGR is reported as about 4.9% (accept 4.5% to 5.3%).",
         "met": true,
-        "note": "CAGR is reported as 4.88%, which falls inside the accepted range 4.5%–5.3%."
+        "note": "Met — CAGR is reported as 4.88%, which lies within the accepted range of 4.5% to 5.3%."
       },
       {
         "kind": "coverage",
         "criterion": "Yearly % changes are computed for the years in the range.",
         "met": true,
-        "note": "Yearly percent changes are provided for the applicable years (2011–2024); 2010 correctly shows no prior-year change."
+        "note": "Met — Yearly % changes are computed and shown for the years in the range (2011–2024; 2010 appropriately marked as —)."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "A data source is named with a URL: MetalCharts.org (https://www.metalcharts.org/gold-price-history)."
+        "note": "Met — Data source is named (MetalCharts.org) and a URL is provided."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

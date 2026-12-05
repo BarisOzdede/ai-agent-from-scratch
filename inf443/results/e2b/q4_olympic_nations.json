@@ -37,7 +37,7 @@
     "sandbox_executions": 1,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.003,
+  "judge_cost_usd": 0.00232,
   "tools_created": [
     "linear_regression_fit"
   ],
@@ -50,29 +50,11 @@
         "kind": "numeric",
         "criterion": "Nation counts are given for all 17 Games 1960-2024 and match Wikipedia within +/-2 (e.g. 1960: 83-84, 1976: 92, 1980: 80, 1984: 140, 2000: 199, 2024: 206).",
         "met": true,
-        "note": "All 17 Games 1960–2024 are listed with nation counts; counts match the cited Wikipedia infobox values and are within ±2 of the examples (e.g., 1960=83, 1976=92, 1980=80, 1984=140, 2000=199, 2024=204 which is within 2 of 206)."
-      },
-      {
-        "kind": "numeric",
-        "criterion": "The linear trend slope is about 2.3 nations per year (accept 2.0 to 2.6 per year, or 8 to 10.5 per Games).",
-        "met": true,
-        "note": "Reported linear slope = 2.275735294117655, which lies within the accepted range 2.0–2.6 (equivalently 8–10.5 per Games)."
-      },
-      {
-        "kind": "coverage",
-        "criterion": "All 17 Games are included, including the boycott years 1976, 1980 and 1984.",
-        "met": true,
-        "note": "Dataset includes boycott years 1976, 1980, and 1984."
-      },
-      {
-        "kind": "sources",
-        "criterion": "The data source is named (page title or URL).",
-        "met": true,
-        "note": "Each entry includes a named source (Wikipedia page title and URL); a sources list is provided."
+        "note": "Each row includes a Wikipedia URL and page title; the data source is explicitly named for every value."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
         "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_io4cs3grxd5i/chart_1.png, /home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_io4cs3grxd5i/chart_2.png"
       }
@@ -80,7 +62,8 @@
     "charts": [
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_io4cs3grxd5i/chart_1.png",
       "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/e2b_io4cs3grxd5i/chart_2.png"
-    ]
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {

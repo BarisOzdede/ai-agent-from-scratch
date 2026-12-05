@@ -37,7 +37,7 @@
     "sandbox_executions": 1,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.00193,
+  "judge_cost_usd": 0.00221,
   "tools_created": [
     "compute_ratios"
   ],
@@ -50,28 +50,29 @@
         "kind": "numeric",
         "criterion": "The five mountains are Everest, K2, Kangchenjunga, Lhotse and Makalu with heights of about 8849, 8611, 8586, 8516 and 8485 m (accept +/-10 m).",
         "met": true,
-        "note": "Criterion 1 met: The answer lists Everest, K2, Kangchenjunga, Lhotse, Makalu with heights 8848.86, 8611.0, 8586.0, 8516.0, 8485.0 — all within ±10 m of the reference values."
+        "note": "Criterion 1 met: The answer lists Everest 8848.86, K2 8611, Kangchenjunga 8586, Lhotse 8516, Makalu 8485 — all within ±10 m of the required values."
       },
       {
         "kind": "numeric",
         "criterion": "The Ararat ratios are about 1.72, 1.68, 1.67, 1.66 and 1.65 (accept +/-0.01).",
         "met": true,
-        "note": "Criterion 2 met: The computed ratios [1.72257, 1.67627, 1.67140, 1.65778, 1.65174] (rounded to [1.72,1.68,1.67,1.66,1.65]) are within ±0.01 of the target ratios."
+        "note": "Criterion 2 met: The answer shows exact ratios [1.722573486470703, 1.676270196612809, 1.6714035429238856, 1.6577769125948998, 1.6517422620206346] and rounded [1.72, 1.68, 1.67, 1.66, 1.65], each within ±0.01 of the targets."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Criterion 3 met: The answer names data sources (page titles) and provides URLs for each mountain; Mount Ararat is noted as user-provided."
+        "note": "Criterion 3 met: The answer names data sources (page titles and URLs for each mountain’s Wikipedia page) and notes Mount Ararat height as user-provided."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

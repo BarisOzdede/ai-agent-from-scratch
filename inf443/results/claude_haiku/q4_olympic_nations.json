@@ -37,7 +37,7 @@
     "sandbox_executions": 3,
     "sandbox_errors": 0
   },
-  "judge_cost_usd": 0.0028,
+  "judge_cost_usd": 0.00227,
   "tools_created": [],
   "tools_reused": [],
   "grade": {
@@ -48,34 +48,35 @@
         "kind": "numeric",
         "criterion": "Nation counts are given for all 17 Games 1960-2024 and match Wikipedia within +/-2 (e.g. 1960: 83-84, 1976: 92, 1980: 80, 1984: 140, 2000: 199, 2024: 206).",
         "met": true,
-        "note": "All 17 years 1960–2024 are listed and the nation counts match the example Wikipedia values within ±2 (e.g., 1960=83, 1976=92, 1980=80, 1984=140, 2000=199, 2024=204 which is within ±2 of 206)."
+        "note": "All 17 years (1960–2024) are listed with nation counts; the example years match the Wikipedia values within ±2 (e.g. 1960=83, 1976=92, 1980=80, 1984=140, 2000=199, 2024=204 is within 206±2)."
       },
       {
         "kind": "numeric",
         "criterion": "The linear trend slope is about 2.3 nations per year (accept 2.0 to 2.6 per year, or 8 to 10.5 per Games).",
         "met": true,
-        "note": "Reported slope = 2.27 nations/year, which lies within the accepted range 2.0–2.6 (equivalently 8–10.5 per Games)."
+        "note": "Slope reported as 2.27 nations/year, which falls inside the accepted range 2.0–2.6 (≈2.3)."
       },
       {
         "kind": "coverage",
         "criterion": "All 17 Games are included, including the boycott years 1976, 1980 and 1984.",
         "met": true,
-        "note": "The dataset contains all 17 Summer Games including the boycott years 1976, 1980 and 1984 (each present in the table)."
+        "note": "All 17 Games are included and the boycott years 1976, 1980 and 1984 appear in the table."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "A data source is named and a URL is provided: https://www.thissportlife.com/games/olympic-games-summer/countries/participate-number.htm."
+        "note": "A data source is provided (page title and URL: This Sport Life — https://www.thissportlife.com/games/olympic-games-summer/countries/participate-number.htm)."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": false,
         "note": "no chart file found"
       }
     ],
-    "charts": []
+    "charts": [],
+    "chart_path_in_answer": false
   },
   "trace": {
     "config": {

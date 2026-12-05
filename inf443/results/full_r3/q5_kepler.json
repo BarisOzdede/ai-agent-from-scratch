@@ -37,7 +37,7 @@
     "sandbox_executions": 4,
     "sandbox_errors": 2
   },
-  "judge_cost_usd": 0.00284,
+  "judge_cost_usd": 0.00231,
   "tools_created": [
     "fit_loglog",
     "plot_loglog_with_fit",
@@ -54,30 +54,32 @@
         "kind": "numeric",
         "criterion": "Values for all 8 planets match NASA data within +/-2% (e.g. Earth 1 AU / 1 yr, Jupiter about 5.20 AU / 11.86 yr, Neptune about 30.07 AU / 164.8 yr).",
         "met": true,
-        "note": "All eight planets' semi-major axes and orbital periods match NASA/NSSDC values within ±2% (minor differences are within tolerance)."
+        "note": "All eight planets have semi-major axes and periods listed; values match the NASA/NSSDC fact sheet numbers given and are within ±2% (examples: Earth 1 AU/1 yr, Jupiter 5.20 AU/11.90 yr, Neptune 30.05 AU/163.7 yr)."
       },
       {
         "kind": "numeric",
         "criterion": "The log-log fit slope is about 1.5 (accept 1.48 to 1.52) and is stated to confirm Kepler's third law.",
         "met": true,
-        "note": "Reported log10 fit slope m = 1.498040 is within the accepted range 1.48–1.52 and the answer explicitly states this verifies Kepler's third law."
+        "note": "The reported log10 fit slope m = 1.498040 lies inside the accepted range 1.48–1.52 and the answer explicitly interprets this as confirming Kepler's third law (P ∝ a^{3/2})."
       },
       {
         "kind": "sources",
         "criterion": "The data source is named (page title or URL).",
         "met": true,
-        "note": "Source is clearly named: \"Planetary Fact Sheet — NSSDC / NASA — https://nssdc.gsfc.nasa.gov/planetary/factsheet\"."
+        "note": "The data source is named and a URL is provided: \"Planetary Fact Sheet — NSSDC / NASA — https://nssdc.gsfc.nasa.gov/planetary/factsheet\"."
       },
       {
         "kind": "chart",
-        "criterion": "A chart file named in the answer exists.",
+        "criterion": "The run produced at least one chart file.",
         "met": true,
-        "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/d6d7a52d29b2/chart_1.png"
+        "note": "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/d6d7a52d29b2/chart_1.png, /home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/f6415da637a1/chart_1.png"
       }
     ],
     "charts": [
-      "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/d6d7a52d29b2/chart_1.png"
-    ]
+      "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/d6d7a52d29b2/chart_1.png",
+      "/home/baris67/Desktop/INF443/inf443-agents/inf443/outputs/f6415da637a1/chart_1.png"
+    ],
+    "chart_path_in_answer": true
   },
   "trace": {
     "config": {
